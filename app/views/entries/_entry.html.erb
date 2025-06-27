@@ -1,0 +1,33 @@
+
+<div class="card">
+  <div id="<%= dom_id entry %>">
+    <header class="card-header">
+       <p class="card-header-title">
+        <strong class="has-text-black">Sneaker Name(and Model#):&nbsp;</strong>
+        <%= entry.AJ_num %>
+      </p>
+   </header>
+   <div class= "card-content">
+      <div class="content">
+      <p>
+        <strong class="has-text-black">Colorway:</strong>
+        <%= entry.colorway %>
+      </p>
+      <p>
+        <strong class="has-text-black">Street name:</strong>
+        <%= entry.street_name %>
+      </p>
+      <p>
+        <strong class="has-text-black">Size:</strong>
+        <%= entry.size %>
+      </p>
+      <p class="italic">Logged <%= time_ago_in_words(entry.created_at)%></p>
+      <div class="card-footer">
+          <p>
+            <%= link_to "Show this entry", entry, class: "card-footer-item" %>
+          </p>
+        </div>
+      </div>
+   </div>
+  </div>
+</div>

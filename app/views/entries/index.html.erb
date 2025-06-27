@@ -1,0 +1,20 @@
+<% content_for :title do %>
+  Sneaker Vault &dash; <%DateTime.now%>
+<%end%>
+
+<% content_for :title, "Entries" %>
+
+<div class="columns mt-6 is-centered">
+<div id="entries">
+  <div class="column is-two-quarter">
+      <% @entries.each do |entry| %>
+        <%= render entry %>
+        <%# View entry was here %>
+      <% end %>
+    </div>
+  </div>
+</div>
+  <%# <div class="card-footer">
+  </div> %>
+<%= link_to "New entry", new_entry_path %>
+</div>
