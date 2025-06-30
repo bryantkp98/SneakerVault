@@ -1,4 +1,4 @@
-# README
+# SneakerVault
 
 This application helps users keep track of the sneakers their value within their collection
 
