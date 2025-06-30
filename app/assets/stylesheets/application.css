@@ -28,9 +28,13 @@
 
 .logo{
     height: 75px;
+    margin: 20px;
 }
 .logoTitle{
-    color: black;
-    padding: 10px;
-     margin-top: 8.75px;
+    margin-top: 37.5px;
+}
+.newEntry{
+    margin-top: 15px;
+    display: grid;
+    justify-content: center;
 }
